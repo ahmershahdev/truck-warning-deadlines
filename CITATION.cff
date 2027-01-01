@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Cite this dataset version when using the aggregate tables or checks."
+type: dataset
+title: "Truck warning deadlines under paired telemetry outages"
+authors:
+  - given-names: Syed Ahmer
+    family-names: Shah
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0003-8008-8400"
+version: "1.0.0"
+date-released: "2027-01-01"
+doi: "10.5281/zenodo.25869933"
+url: "https://zenodo.org/records/25869933"
+repository-code: "https://github.com/ahmershahdev/truck-warning-deadlines"
+license: CC-BY-4.0
+keywords:
+  - predictive maintenance
+  - automotive telemetry
+  - robustness
+  - warning lead time

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Truck warning deadlines">
+  <title>Truck warning deadlines</title>
+  <rect width="128" height="128" rx="24" fill="#092634"/>
+  <path fill="#F6F5E9" d="M17 91V49Q17 43 23 43H84Q89 43 89 48V91Z"/>
+  <path fill="none" stroke="#092634" stroke-width="6" stroke-linejoin="round"
+        d="M16 71H34L41 60L51 79L62 54L69 66H90"/>
+  <path fill="#55E5C2" d="M94 58H106Q110 58 112 62L122 80V91H94Z"/>
+  <path fill="#092634" d="M100 64H106L113 77H100Z"/>
+  <path fill="#F6F5E9" d="M10 95H123V101H10Z"/>
+  <g fill="#F6F5E9" stroke="#092634" stroke-width="4">
+    <circle cx="33" cy="100" r="11"/>
+    <circle cx="102" cy="100" r="11"/>
+  </g>
+  <circle fill="#092634" cx="33" cy="100" r="3.5"/>
+  <circle fill="#092634" cx="102" cy="100" r="3.5"/>
+  <path fill="#55E5C2" d="M17 33H56V38H17ZM5 81H13V86H5ZM8 52H13V57H8Z"/>
+  <path fill="#FFB348" d="M70 21H75L70 38H65ZM80 21H85L80 38H75ZM90 21H95L90 38H85Z"/>
+</svg>
