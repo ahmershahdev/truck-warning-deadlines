@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-labelledby="title desc">
+  <title id="title">Cells that gained or lost a timely warning</title>
+  <desc id="desc">The four-reading buffer has a six-step budget. At six steps of required lead, 1,014 cells gained and 10,064 lost a warning. At twelve steps, 927 gained and 10,256 lost a warning. All four bars use the same scale.</desc>
+  <rect width="840" height="300" rx="16" fill="#092634"/>
+  <g font-family="Arial, sans-serif" fill="#F6F5E9">
+    <text x="32" y="43" font-size="26" font-weight="700">Which cells changed warning status?</text>
+    <g font-size="18" fill="#C7DCE1">
+      <text x="32" y="75">Four-reading buffer against immediate decisions · Six-step budget</text>
+    </g>
+    <path d="M32 96H808 M32 191H808" stroke="#385764"/>
+    <path d="M282 111V176 M282 206V271" stroke="#ABC2CA"/>
+    <g font-size="20" font-weight="700">
+      <text x="32" y="139">6 steps</text>
+      <text x="32" y="234">12 steps</text>
+    </g>
+    <g font-size="17" fill="#C7DCE1">
+      <text x="32" y="163">required lead</text>
+      <text x="32" y="258">required lead</text>
+    </g>
+    <g fill="#55E5C2">
+      <rect x="282" y="117" width="44.616" height="18"/>
+      <rect x="282" y="212" width="40.788" height="18"/>
+    </g>
+    <g fill="#FFB348">
+      <rect x="282" y="152" width="442.816" height="18"/>
+      <rect x="282" y="247" width="451.264" height="18"/>
+    </g>
+    <g font-size="19">
+      <text x="181" y="133">Gained</text>
+      <text x="181" y="168">Lost</text>
+      <text x="181" y="228">Gained</text>
+      <text x="181" y="263">Lost</text>
+    </g>
+    <g font-size="19" font-weight="700">
+      <text x="338" y="133">1,014</text>
+      <text x="736" y="168">10,064</text>
+      <text x="334" y="228">927</text>
+      <text x="745" y="263">10,256</text>
+    </g>
+  </g>
+</svg>
