@@ -9,7 +9,8 @@ authors:
     orcid: "https://orcid.org/0009-0003-8008-8400"
 version: "1.0.0"
 date-released: "2027-01-01"
-url: "https://github.com/ahmershahdev/truck-warning-deadlines/releases/tag/v1.0.0"
+doi: "10.5281/zenodo.25869933"
+url: "https://zenodo.org/records/25869933"
 repository-code: "https://github.com/ahmershahdev/truck-warning-deadlines"
 license: CC-BY-4.0
 keywords:

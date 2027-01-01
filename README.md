@@ -9,13 +9,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ahmershahdev/truck-warning-deadlines/releases/tag/v1.0.0"><img alt="Dataset version 1.0.0" src="https://img.shields.io/badge/dataset-v1.0.0-09695c"></a>
+  <a href="https://doi.org/10.5281/zenodo.25869933"><img alt="Zenodo dataset DOI 10.5281/zenodo.25869933" src="https://zenodo.org/badge/DOI/10.5281/zenodo.25869933.svg"></a>
   <a href="https://github.com/ahmershahdev/truck-warning-deadlines/actions/workflows/reproduce.yml"><img alt="Reproduction checks" src="https://github.com/ahmershahdev/truck-warning-deadlines/actions/workflows/reproduce.yml/badge.svg"></a>
   <a href="LICENSE.md"><img alt="Data and documentation under CC BY 4.0" src="https://img.shields.io/badge/data-CC%20BY%204.0-145d79"></a>
   <a href="LICENSE.md#code"><img alt="Code under MIT" src="https://img.shields.io/badge/code-MIT-284052"></a>
 </p>
 
 <p align="center">
+  <a href="https://ahmershah.dev/researches/truck-warning-deadlines">Interactive study</a> ·
   <a href="https://github.com/ahmershahdev/truck-warning-deadlines/releases/tag/v1.0.0">Download v1.0.0</a> ·
   <a href="#reproduce-the-comparisons">Reproduce</a> ·
   <a href="data/README.md">Data dictionary</a> ·
@@ -128,7 +129,9 @@ or reconstruct each decision.
 ## Citation and reuse
 
 **Syed Ahmer Shah (2027).** *Truck warning deadlines under paired telemetry
-outages* (Version 1.0.0) [Data set]. GitHub.
+outages* (Version 1.0.0) [Data set]. Zenodo.
+[10.5281/zenodo.25869933](https://doi.org/10.5281/zenodo.25869933)
+
 [Release](https://github.com/ahmershahdev/truck-warning-deadlines/releases/tag/v1.0.0) ·
 [Tagged files](https://github.com/ahmershahdev/truck-warning-deadlines/tree/v1.0.0) ·
 [Citation metadata](CITATION.cff)
