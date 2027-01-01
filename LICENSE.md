@@ -5,7 +5,7 @@
 Syed Ahmer Shah licenses the aggregate tables, original documentation, artwork,
 and wiki under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 Give credit, link to the license, and identify any changes. Cite the
-[versioned dataset](https://github.com/ahmershahdev/truck-warning-deadlines/releases/tag/v1.0.0).
+[versioned dataset](https://doi.org/10.5281/zenodo.25869933).
 
 The [data dictionary](data/README.md) credits the creators of the source
 data and describes the changes. Their original CC BY 4.0 terms remain in
